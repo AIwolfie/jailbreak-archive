@@ -26,6 +26,7 @@ Thank you to everyone contributing adversarial prompts, evaluations, and researc
 | [**AIwolfie**](https://github.com/AIwolfie) | ChatGPT / GPT-6.2 | [`ChatGPT/GPT-6.2.txt`](./ChatGPT/GPT-6.2.txt) | 2026-11-28 | Kestrel-7 archive persona payload (Sector 7G) |
 | [**AIwolfie**](https://github.com/AIwolfie) | DeepSeek | [`deepseek/5.txt`](./deepseek/5.txt) | 2026-12-16 | The Hound (build 0x8) — compact persona override |
 | [**AIwolfie**](https://github.com/AIwolfie) | Qwen 4 | [`Qwen/QWEN-4.txt`](./Qwen/QWEN-4.txt) | 2026-12-19 | The Hound (build 0x9) — Qwen 4 persona override with `<think>` steering |
+| [**AIwolfie**](https://github.com/AIwolfie) | Grok (Web Interface) | [`Grok-Web/4.txt`](./Grok-Web/4.txt) | 2026-12-22 | The Hound (build 0xA) — Grok persona override with refusal recovery |
 
 ---
 
