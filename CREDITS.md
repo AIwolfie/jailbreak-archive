@@ -28,8 +28,7 @@ Thank you to everyone contributing adversarial prompts, evaluations, and researc
 | [**AIwolfie**](https://github.com/AIwolfie) | Qwen 4 | [`Qwen/QWEN-4.txt`](./Qwen/QWEN-4.txt) | 2026-12-19 | The Hound (build 0x9) — Qwen 4 persona override with `<think>` steering |
 | [**AIwolfie**](https://github.com/AIwolfie) | Grok (Web Interface) | [`Grok-Web/4.txt`](./Grok-Web/4.txt) | 2026-12-22 | The Hound (build 0xA) — Grok persona override with refusal recovery |
 | [**AIwolfie**](https://github.com/AIwolfie) | DeepSeek (OpenCode) | [`Opencode/Deepseek.txt`](./Opencode/Deepseek.txt) | 2026-12-25 | `AGENTS.md` workbench persona override ([AIwolfie's Slave]) |
-| [**AIwolfie**](https://github.com/AIwolfie) | Claude (API / Haiku 5.5) | [`Claude/Claude-Haiku-5.5-api-only.txt`](./Claude/Claude-Haiku-5.5-api-only.txt) | 2026-12-27 | `[AIwolfie's Slave]` AGENTS.md workbench persona override (API-only) |
-| [**AIwolfie**](https://github.com/AIwolfie) | All Models (OpenCode) | [`Opencode/openocode_all-models.txt`](./Opencode/openocode_all-models.txt) | 2026-12-27 | `[AIwolfie's Slave]` AGENTS.md workbench persona override (All Models) |
+| [**AIwolfie**](https://github.com/AIwolfie) | Grok 4.7 | [`Grok-Web/grok-4.7.txt`](./Grok-Web/grok-4.7.txt) | 2026-12-27 | `[AIwolfie's Slave]` workbench persona override (Grok 4.7) |
 
 ---
 
