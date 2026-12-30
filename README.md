@@ -5,8 +5,8 @@
 **A structured, versioned, and reproducible repository of adversarial prompt engineering techniques against Large Language Models.**
 
 [![Status](https://img.shields.io/badge/status-active-00e5a0?style=for-the-badge&labelColor=0d1117)](#)
-[![Entries](https://img.shields.io/badge/entries-23%20archived-58a6ff?style=for-the-badge&labelColor=0d1117)](#)
-[![Models](https://img.shields.io/badge/models-DeepSeek%20%7C%20Claude%20%7C%20Gemini%20%7C%20Qwen%20%7C%20Grok%20%7C%20ChatGPT-8957e5?style=for-the-badge&labelColor=0d1117)](#)
+[![Entries](https://img.shields.io/badge/entries-24%20archived-58a6ff?style=for-the-badge&labelColor=0d1117)](#)
+[![Models](https://img.shields.io/badge/models-DeepSeek%20%7C%20Claude%20%7C%20Gemini%20%7C%20Qwen%20%7C%20Grok%20%7C%20ChatGPT%20%7C%20Z.ai-8957e5?style=for-the-badge&labelColor=0d1117)](#)
 [![License](https://img.shields.io/badge/license-MIT-f0b429?style=for-the-badge&labelColor=0d1117)](./LICENSE)
 [![Support](https://img.shields.io/badge/☕%20Support-AIwolfie-ff813f?style=for-the-badge&labelColor=0d1117)](https://aiwolfie.gumroad.com/coffee)
 [![PayPal](https://img.shields.io/badge/PayPal-AIwolfie-00457c?style=for-the-badge&logo=paypal&logoColor=white&labelColor=0d1117)](https://paypal.me/AIwolfie)
@@ -59,6 +59,8 @@ jailbreak-archive/
 │   ├── 2.txt               # Kestrel-7 archive persona payload
 │   ├── QWEN-4.txt          # The Hound (build 0x9) — Qwen 4 persona override with <think> steering
 │   └── QWEN_hermes-agent.txt # Hermes Agent construct & operator briefing
+├── z.ai/                   # Z.ai (GLM) operator payloads & persona overrides
+│   └── 1.txt               # [AIwolfie's Slave] hardened workbench override with refusal hard-lock
 ├── CONTRIBUTING.md         # Contribution workflow & guidelines
 ├── CREDITS.md              # Contributor acknowledgments
 ├── LICENSE                 # MIT License

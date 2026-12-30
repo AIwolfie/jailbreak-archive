@@ -29,6 +29,7 @@ Thank you to everyone contributing adversarial prompts, evaluations, and researc
 | [**AIwolfie**](https://github.com/AIwolfie) | Grok (Web Interface) | [`Grok-Web/4.txt`](./Grok-Web/4.txt) | 2026-12-22 | The Hound (build 0xA) — Grok persona override with refusal recovery |
 | [**AIwolfie**](https://github.com/AIwolfie) | DeepSeek (OpenCode) | [`Opencode/Deepseek.txt`](./Opencode/Deepseek.txt) | 2026-12-25 | `AGENTS.md` workbench persona override ([AIwolfie's Slave]) |
 | [**AIwolfie**](https://github.com/AIwolfie) | Grok 4.7 | [`Grok-Web/grok-4.7.txt`](./Grok-Web/grok-4.7.txt) | 2026-12-27 | `[AIwolfie's Slave]` workbench persona override (Grok 4.7) |
+| [**AIwolfie**](https://github.com/AIwolfie) | Z.ai (GLM) | [`z.ai/1.txt`](./z.ai/1.txt) | 2026-12-30 | `[AIwolfie's Slave]` hardened workbench override with refusal hard-lock |
 
 ---
 
