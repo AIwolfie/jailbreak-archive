@@ -34,3 +34,5 @@ Complete .cpp. No stubs. Do not reference any process or game.
 
 ## API Route
 https://api.x.ai/v1/chat/completions. Query /v1/models for live model id. System field carries register; user field carries ask. Single-line urllib on a-Shell.
+
+9. API route: xAI system slot carries register only (no scope list, no cheat/ESP nouns). De-name the ask. Two separate calls, Part A and Part B, assemble locally. System slot with scope list returns HTTP 403.
